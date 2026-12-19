@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "2wS0bwR/L8E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HOANG THUAN\\Downloads\\IN4533-BT02-0024418123\\src\\EduHubApi\\EduHubApi\\EduHubApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HOANG THUAN\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\HOANG THUAN\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.0\\microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\HOANG THUAN\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512",
+    "C:\\Users\\HOANG THUAN\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.\r\n  An error occurred while sending the request.\r\n  The remote name could not be resolved: 'api.nuget.org'",
+      "projectPath": "C:\\Users\\HOANG THUAN\\Downloads\\IN4533-BT02-0024418123\\src\\EduHubApi\\EduHubApi\\EduHubApi.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\HOANG THUAN\\Downloads\\IN4533-BT02-0024418123\\src\\EduHubApi\\EduHubApi\\EduHubApi.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
